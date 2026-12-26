@@ -41,7 +41,7 @@ input:focus-visible,button:focus-visible{outline:4px solid #fff;outline-offset:3
 </form>
 <script>
 (() => {
-  const $ = i => document.getElementById(i), data = fetch('data-025bd62582b1.bin').then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }); data.catch(() => {});
+  const $ = i => document.getElementById(i), data = fetch('data-9ddb51402434.bin').then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }); data.catch(() => {});
   const norm = s => s.trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   async function open(pw) { // the file: 16 bytes salt, 12 bytes iv, AES-256-GCM payload
     const b = new Uint8Array(await data), base = await crypto.subtle.importKey('raw', new TextEncoder().encode(norm(pw)), 'PBKDF2', false, ['deriveKey']);
